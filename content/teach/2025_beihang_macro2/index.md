@@ -14,4 +14,4 @@ featureAsset: "img/feature_teach.webp"
 
 Seesion: Introduction to continuous time macroeconomics
 
-[Slides](session_continuous_time.pdf)
+[Slides](session2.pdf)
