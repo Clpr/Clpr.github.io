@@ -31,10 +31,7 @@
   pageRef = "teach"
   weight = 10  
 
-[[main]]
-  name = "Topic: Computational Economics"
-  pageRef = "comp"
-  weight = 10  
+
 
 
 #[[main]]
