@@ -3,6 +3,24 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-11-17T00:00:01-07:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/teach/</loc>
+    <lastmod>2026-11-17T00:00:01-07:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/teach/2026_pku_workshop/</loc>
+    <lastmod>2026-11-17T00:00:01-07:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/code/</loc>
     <lastmod>2026-04-19T00:00:01-07:00</lastmod>
     <changefreq>daily</changefreq>
@@ -10,12 +28,6 @@
   </url>
   <url>
     <loc>http://localhost:1313/code/005_distributionalregressionpdf/</loc>
-    <lastmod>2026-04-19T00:00:01-07:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/</loc>
     <lastmod>2026-04-19T00:00:01-07:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -123,12 +135,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/teach/</loc>
-    <lastmod>2025-04-30T00:00:01-07:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>http://localhost:1313/code/boxdomains.jl/</loc>
     <lastmod>2025-04-30T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -159,11 +165,6 @@
   </url>
   <url>
     <loc>http://localhost:1313/research/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/comp/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
